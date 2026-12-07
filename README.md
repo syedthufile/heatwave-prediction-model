@@ -16,6 +16,18 @@ A modular Indian climate intelligence platform for historical analysis, explorat
 - PDF report generation
 - FastAPI optional API
 
+## Screenshots
+
+Captured from the running app using the supplied climate dataset.
+
+| Overview | Dataset Studio |
+| --- | --- |
+| ![Climate overview](screenshots/overview.png) | ![Dataset Studio](screenshots/dataset-studio.png) |
+
+| Future forecast | India climate map |
+| --- | --- |
+| ![10-year future forecast](screenshots/forecast-center.png) | ![India city climate map](screenshots/climate-map.png) |
+
 ## Run locally
 
 ```powershell
